@@ -56,7 +56,6 @@ cache_efficiency:"40% database query offload via Redis tiered caching and async 
 messaging:       "Apache Kafka (Decoupled event publishing) • RabbitMQ worker queues"
 cicd_automation: "Jenkins (Declarative Pipelines) • GitHub Actions • Argo CD GitOps • SonarQube • Trivy"
 academics:       "B.Tech in ECE, SVCE Tirupati (CGPA: 8.5 / 10 • Class of 2026)"
-extended_offers: ["Axlero Solutions", "Infotact Solutions", "Axonbloom Talent"]
 status:          "Architecting high-throughput distributed backends & automated cloud resilience"
 ```
 
@@ -160,11 +159,10 @@ status:          "Architecting high-throughput distributed backends & automated 
 
 | Credential | Issuing Organization | Verification Date |
 |:---|:---|:---|
-| **AWS Cloud Practitioner (CLF-C02) Official Practice** | AWS Training & Certification | Nov 2025 |
-| **Oracle Cloud Infrastructure Foundations Associate (1Z0-1085-25)** | Oracle University | Jul 2025 |
+| **Oracle Cloud Infrastructure Foundations Associate (1Z0-1085-25)** | Oracle University | Sep 2025 |
+| **CCNA: Switching, Routing & Wireless Essentials** | Cisco Networking Academy | Sep 2025 |
 | **DevOps Basics for Everyone** | IBM | May 2024 |
-| **Software Engineer Intern** | HackerRank | Apr 2026 |
-| **Problem Solving (Intermediate)** | HackerRank | Nov 2025 |
+| **Problem Solving (Intermediate)** | HackerRank | Apr 2026 |
 
 ---
 
@@ -282,21 +280,6 @@ mvn spring-boot:run -Dspring-boot.run.profiles=prod
 | **Data Schema** | **6-table normalized relational schema** in MySQL 8.0 with InnoDB transactional integrity |
 | **Token Invalidation** | Instant O(1) **Redis Token Blacklist** (`jti` TTL) for immediate session termination on logout |
 | **Repository** | [`github.com/Nikhilreddy810/User_Management`](https://github.com/Nikhilreddy810/User_Management) |
-
----
-
-### 🧠 Problem Solving & DSA Telemetry
-
-<div align="center">
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-100%2B_Problems_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Algorithms-Trees_•_Graphs_•_DP-005571?style=for-the-badge" alt="DSA" />
-  <img src="https://img.shields.io/badge/HackerRank-Problem_Solving_Intermediate-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
-  <img src="https://img.shields.io/badge/SQL-Advanced_Queries_&_Joins-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-
-</div>
 
 ---
 
